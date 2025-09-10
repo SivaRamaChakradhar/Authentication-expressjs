@@ -1,0 +1,25 @@
+###
+POST http://localhost:3000/register
+Content-Type: application/json
+{
+  "username": "kiran",
+  "name": "chvmkiran",
+  "password": "kiran_67",
+  "gender": "male",
+  "location": "pithapuram"
+}
+
+POST http://localhost:3000/login
+Content-Type: application/json
+{
+  "username": "adam_ricrd",
+  "password": "richard_567"
+}
+
+PUT http://localhost:3000/change-password
+Content-Type: application/json
+{
+  "username": "adam_richard",
+  "oldPassword": "richard_567",
+  "newPassword": "richard@123"
+}
